@@ -1,6 +1,9 @@
 from pathlib import Path
 
-TEXT = "The outage happened because the backup server got promoted to production, read its own job description, and quit on the spot."
+TEXT = """Shelf Life
+You run a corner shop where every item expires, every customer lies, and the freezer has opinions.
+Restock shelves, haggle with suppliers, and talk the freezer out of another midnight rebellion.
+Every run reshuffles the suppliers, the lies, and the freezer's mood — no two shops go bankrupt the same way."""
 
 def main() -> None:
     out = Path("/output/entry.txt")
